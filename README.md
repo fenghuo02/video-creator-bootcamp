@@ -8,7 +8,8 @@
 ## 5 分钟上手
 
 1. 读 [`00-start-here.md`](./00-start-here.md) — 选路径 A（搬运混剪）或 B（原创）
-2. 填 [`00-contract.md`](./00-contract.md) — 每周时间、赛道、底线
+2. **YouTube Faceless 交易心理号？** → [`niches/faceless-behavior-shorts/`](./niches/faceless-behavior-shorts/) ⭐ NEW
+3. 填 [`00-contract.md`](./00-contract.md) — 每周时间、赛道、底线
 3. 打开 [`roadmap/phase-0-prep.md`](./roadmap/phase-0-prep.md) — 第 1–2 周准备
 4. 按平台读 [`platforms/`](./platforms/) 对应文档并完成账号搭建
 5. 用 [`templates/weekly-content-plan.md`](./templates/weekly-content-plan.md) 排本周内容
@@ -66,6 +67,10 @@ video-creator-bootcamp/
 │   ├── phase-2-grow.md           第 7–12 周
 │   └── 90-day-milestones.md      90 天里程碑
 │
+├── niches/                       ⭐ NEW  垂直赛道方案
+│   ├── faceless-behavior-shorts/ YouTube Faceless 交易心理 Shorts 完整方案
+│   └── douyin-christian-praise-analysis.md  抖音基督赞歌可行性分析
+│
 └── templates/
     ├── weekly-content-plan.md
     ├── video-production-checklist.md
@@ -107,3 +112,4 @@ video-creator-bootcamp/
 | 版本 | 日期 |
 |------|------|
 | v1.0 | 2026-06-13 | 首版：0 基础起号 + 搬运混剪 + 三平台手册 |
+| v1.1 | 2026-06-13 | Faceless 交易心理 YouTube 方案 + 抖音赞歌分析 |
