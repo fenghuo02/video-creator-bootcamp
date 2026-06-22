@@ -12,6 +12,7 @@
 | [`youtube-full-plan.md`](./youtube-full-plan.md) | **主方案**：定位、制作、发布、90 天、变现、合规 |
 | [`first-30-titles.md`](./first-30-titles.md) | 前 30 条标题 + 钩子 + 分类 |
 | [`production-sop.md`](./production-sop.md) | 单条制作 SOP（CapCut + AI 配音 + CC0） |
+| [`../../scripts/README.md`](../../scripts/README.md) | **自动化出片** · `make_short.py`（edge-tts + FFmpeg） |
 | [`script-example-01.md`](./script-example-01.md) | 第 1 条完整英文稿 + 分镜 |
 
 ---
