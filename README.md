@@ -71,6 +71,14 @@ video-creator-bootcamp/
 │   ├── faceless-behavior-shorts/ YouTube Faceless 交易心理 Shorts 完整方案
 │   └── douyin-christian-praise-analysis.md  抖音基督赞歌可行性分析
 │
+├── scripts/                      ⭐ NEW  自动化 Shorts 出片
+│   ├── make_short.py             edge-tts + FFmpeg → 1080×1920 mp4
+│   └── README.md                 安装与用法
+│
+├── assets/                       可选 B-roll / BGM
+│   ├── clips/
+│   └── bgm/
+│
 └── templates/
     ├── weekly-content-plan.md
     ├── video-production-checklist.md
@@ -113,3 +121,4 @@ video-creator-bootcamp/
 |------|------|
 | v1.0 | 2026-06-13 | 首版：0 基础起号 + 搬运混剪 + 三平台手册 |
 | v1.1 | 2026-06-13 | Faceless 交易心理 YouTube 方案 + 抖音赞歌分析 |
+| v1.2 | 2026-06-13 | `scripts/make_short.py` 自动化 Faceless Shorts 出片 |
